@@ -49,8 +49,6 @@ https://59d39900ebfb8.streamlock.net/top102/top102/playlist.m3u8
 https://59d39900ebfb8.streamlock.net/top107/top107/playlist.m3u8
 #EXTINF:-1 tvg-id="LencaTV.hn@SD" tvg-name="Lenca TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/fc5IHSy.png" tvg-country="HN" group-title="Honduras",Lenca TV (720p) [Not 24/7]
 https://lencatelevision.com/hls/stream.m3u8
-#EXTINF:-1 tvg-id="MayaTV.hn@SD" tvg-name="Maya TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Maya_TV_logo.png/960px-Maya_TV_logo.png" tvg-country="HN" group-title="Honduras",Maya TV
-https://media.streambrothers.com:19360/8036/8036.m3u8
 #EXTINF:-1 tvg-id="MetroTV.hn@SD" tvg-name="Metro TV (Honduras) (720p)" tvg-logo="https://i.imgur.com/BqS8BHi.png" tvg-country="HN" group-title="Honduras",Metro TV (Honduras) (720p)
 https://s.emisoras.tv:8081/metrotv/index.m3u8
 #EXTINF:-1 tvg-id="MulticableTVLasVegas.hn@SD" tvg-name="Multicable TV Las Vegas (1080p)" tvg-logo="https://i.imgur.com/QYo1eVF.png" tvg-country="HN" group-title="Honduras",Multicable TV Las Vegas (1080p)
